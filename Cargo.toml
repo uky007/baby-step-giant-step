@@ -1,0 +1,16 @@
+[package]
+name = "baby-step-giant-step"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "baby_step_giant_step"
+path = "src/lib.rs"
+
+[[bin]]
+name = "demo"
+path = "src/bin/demo.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-traits = "0.2"
